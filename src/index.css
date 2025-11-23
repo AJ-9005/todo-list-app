@@ -1,0 +1,79 @@
+:root{
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+}
+.card{
+  width: 150px;
+  height: 150px;
+  background-color: red;
+}
+.nav{
+  width: 100rem;
+  display: flex;
+  list-style: none;
+  justify-content: space-around;
+}
+.nav li{
+  cursor: pointer;
+}
+#panel{
+  height: 40px;
+  width: 40px;
+  background-color: black;
+}
+body{
+  background-color: black;
+  color: white;
+}
+#todolist{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1{
+  padding-top: 1.5em;
+}
+.inputbar{
+  width: 100vw;
+  height: auto;
+  display: flex;
+  column-gap: 5px;
+  justify-content: center;
+}
+#newtask{
+  width: 15%;
+  height: 25px;
+}
+#addtask{
+  background-color: red;
+  color: white;
+  font: bold 16px "Times New Roman";
+}
+.taskbox{
+  width: 70vw;
+  background-color: rgb(110, 105, 105);
+  height: auto;
+  color: white;
+  font: bold 36px "Times New Roman";
+  padding: 2px;
+  display: flex;
+  position: relative;
+}
+.taskbox img{
+  width: 15%;
+  height: auto;
+}
+.buttons{
+  position: absolute;
+  right: 1px;
+}
+li{
+  margin-bottom: 10px;
+}
+.buttons img{
+  width: 40px;
+  height: 40px;
+  padding-right: 5px;
+}
